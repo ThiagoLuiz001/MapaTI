@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/">
+    <Project Path="GestaoTI.Application/GestaoTI.Application.csproj" />
+    <Project Path="GestaoTI.Domain/GestaoTI.Domain.csproj" />
+    <Project Path="GestaoTI.Infrastructure/GestaoTI.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="GestaoTI.Communication/GestaoTI.Communication.csproj" />
+    <Project Path="GestaoTI.Exceptions/GestaoTI.Exceptions.csproj" />
+  </Folder>
+</Solution>
