@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestaoTI.Exceptions")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d962afabf837d3299085804304bb10da8040e15d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e37416d0784988640a4f51c5452ce68a467af282")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestaoTI.Exceptions")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestaoTI.Exceptions")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

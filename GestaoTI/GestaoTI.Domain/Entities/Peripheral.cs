@@ -1,9 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿
 using GestaoTI.Domain.Entities.Commons;
 using GestaoTI.Domain.Entities.Enums;
 using GestaoTI.Domain.Interfaces;
+using GestaoTI.Domain.Services;
 
 namespace GestaoTI.Domain.Entities
 {
@@ -30,7 +29,7 @@ namespace GestaoTI.Domain.Entities
 
         public string getInternalCode()
         {
-            throw new NotImplementedException();
+            return Generator.GenarateInternalCode(Id, Type);
         }
 
         public ESector getSector()

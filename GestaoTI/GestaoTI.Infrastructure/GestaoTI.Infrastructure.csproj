@@ -6,4 +6,18 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GestaoTI.Communication\GestaoTI.Communication.csproj" />
+    <ProjectReference Include="..\GestaoTI.Domain\GestaoTI.Domain.csproj" />
+    <ProjectReference Include="..\GestaoTI.Exceptions\GestaoTI.Exceptions.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Data\Entity\Maps\" />
+  </ItemGroup>
+
 </Project>
