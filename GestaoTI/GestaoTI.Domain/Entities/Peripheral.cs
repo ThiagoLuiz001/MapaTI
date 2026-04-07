@@ -1,12 +1,11 @@
-﻿
-using GestaoTI.Domain.Entities.Commons;
+﻿using GestaoTI.Domain.Entities.Commons;
 using GestaoTI.Domain.Entities.Enums;
 using GestaoTI.Domain.Interfaces;
 using GestaoTI.Domain.Services;
 
 namespace GestaoTI.Domain.Entities
 {
-    public class Peripheral : Dbo, IEquipament
+    public class Peripheral : DboMachine, IEquipament
     {
 
         public string Model { get; set; } = string.Empty;
@@ -15,7 +14,7 @@ namespace GestaoTI.Domain.Entities
         public ESector Sector { get; set; }
 
 
-
+        public void SetInternalCode()=> InternalCode =Generator.GenarateInternalCode(Id, Type);
 
         public string getDescription()
         {
@@ -29,7 +28,7 @@ namespace GestaoTI.Domain.Entities
 
         public string getInternalCode()
         {
-            return Generator.GenarateInternalCode(Id, Type);
+            return InternalCode;
         }
 
         public ESector getSector()

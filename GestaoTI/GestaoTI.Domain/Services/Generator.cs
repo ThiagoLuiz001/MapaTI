@@ -3,7 +3,7 @@ using System.Text;
 
 namespace GestaoTI.Domain.Services
 {
-    public static class Generator
+    public class Generator
     {
         public static string GenarateInternalCode(int id, Etype type)
         {

@@ -3,52 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{66A48EA3-0FFF-B35B-18E0-0D7A0B2E68A0}|GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.infrastructure\\data\\entity\\repository\\repositoryequipament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66A48EA3-0FFF-B35B-18E0-0D7A0B2E68A0}|GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj|solutionrelative:gestaoti.infrastructure\\data\\entity\\repository\\repositoryequipament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{66A48EA3-0FFF-B35B-18E0-0D7A0B2E68A0}|GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.infrastructure\\data\\entity\\repository\\repositorydesktop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{66A48EA3-0FFF-B35B-18E0-0D7A0B2E68A0}|GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj|solutionrelative:gestaoti.infrastructure\\data\\entity\\repository\\repositorydesktop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B0A06BCD-B56C-2392-E02A-3D7120C46506}|GestaoTI.Exceptions\\GestaoTI.Exceptions.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.exceptions\\dbconcurrencyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B0A06BCD-B56C-2392-E02A-3D7120C46506}|GestaoTI.Exceptions\\GestaoTI.Exceptions.csproj|solutionrelative:gestaoti.exceptions\\dbconcurrencyexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1D30B924-355C-D430-4B7E-2C5B3A95524C}|GestaoTI.Communication\\GestaoTI.Communication.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.communication\\exceptions\\resexceptions.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
-      "RelativeMoniker": "D:0:0:{1D30B924-355C-D430-4B7E-2C5B3A95524C}|GestaoTI.Communication\\GestaoTI.Communication.csproj|solutionrelative:gestaoti.communication\\exceptions\\resexceptions.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B0A06BCD-B56C-2392-E02A-3D7120C46506}|GestaoTI.Exceptions\\GestaoTI.Exceptions.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B0A06BCD-B56C-2392-E02A-3D7120C46506}|GestaoTI.Exceptions\\GestaoTI.Exceptions.csproj|solutionrelative:gestaoti.exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{37F0BF8B-0430-77B5-D730-3605826AD0AC}|GestaoTI.Domain\\GestaoTI.Domain.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.domain\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{37F0BF8B-0430-77B5-D730-3605826AD0AC}|GestaoTI.Domain\\GestaoTI.Domain.csproj|solutionrelative:gestaoti.domain\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{66A48EA3-0FFF-B35B-18E0-0D7A0B2E68A0}|GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.infrastructure\\data\\entity\\gestaodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{66A48EA3-0FFF-B35B-18E0-0D7A0B2E68A0}|GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj|solutionrelative:gestaoti.infrastructure\\data\\entity\\gestaodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{66A48EA3-0FFF-B35B-18E0-0D7A0B2E68A0}|GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.infrastructure\\gestaoti.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{66A48EA3-0FFF-B35B-18E0-0D7A0B2E68A0}|GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj|solutionrelative:gestaoti.infrastructure\\gestaoti.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{88628646-764F-0034-25DF-CFAB6A7C854C}|GestaoTI.Application\\GestaoTI.Application.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.application\\gestaoti.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{88628646-764F-0034-25DF-CFAB6A7C854C}|GestaoTI.Application\\GestaoTI.Application.csproj|solutionrelative:gestaoti.application\\gestaoti.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{37F0BF8B-0430-77B5-D730-3605826AD0AC}|GestaoTI.Domain\\GestaoTI.Domain.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.domain\\entities\\enums\\esector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{37F0BF8B-0430-77B5-D730-3605826AD0AC}|GestaoTI.Domain\\GestaoTI.Domain.csproj|solutionrelative:gestaoti.domain\\entities\\enums\\esector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{37F0BF8B-0430-77B5-D730-3605826AD0AC}|GestaoTI.Domain\\GestaoTI.Domain.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.domain\\entities\\peripheral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{37F0BF8B-0430-77B5-D730-3605826AD0AC}|GestaoTI.Domain\\GestaoTI.Domain.csproj|solutionrelative:gestaoti.domain\\entities\\peripheral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{37F0BF8B-0430-77B5-D730-3605826AD0AC}|GestaoTI.Domain\\GestaoTI.Domain.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.domain\\services\\generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{37F0BF8B-0430-77B5-D730-3605826AD0AC}|GestaoTI.Domain\\GestaoTI.Domain.csproj|solutionrelative:gestaoti.domain\\services\\generator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{37F0BF8B-0430-77B5-D730-3605826AD0AC}|GestaoTI.Domain\\GestaoTI.Domain.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.domain\\entities\\equipament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{37F0BF8B-0430-77B5-D730-3605826AD0AC}|GestaoTI.Domain\\GestaoTI.Domain.csproj|solutionrelative:gestaoti.domain\\entities\\equipament.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1D30B924-355C-D430-4B7E-2C5B3A95524C}|GestaoTI.Communication\\GestaoTI.Communication.csproj|c:\\users\\estagiario\\source\\repos\\mapati\\gestaoti\\gestaoti.communication\\exceptions\\resexceptions.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{1D30B924-355C-D430-4B7E-2C5B3A95524C}|GestaoTI.Communication\\GestaoTI.Communication.csproj|solutionrelative:gestaoti.communication\\exceptions\\resexceptions.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,124 +26,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 8,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "DbConCurrencyException.cs",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Exceptions\\DbConCurrencyException.cs",
-              "RelativeDocumentMoniker": "GestaoTI.Exceptions\\DbConCurrencyException.cs",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Exceptions\\DbConCurrencyException.cs",
-              "RelativeToolTip": "GestaoTI.Exceptions\\DbConCurrencyException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T19:30:39.149Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "NotFoundException.cs",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Exceptions\\NotFoundException.cs",
-              "RelativeDocumentMoniker": "GestaoTI.Exceptions\\NotFoundException.cs",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Exceptions\\NotFoundException.cs",
-              "RelativeToolTip": "GestaoTI.Exceptions\\NotFoundException.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T19:21:03.07Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ResExceptions.resx",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Communication\\Exceptions\\ResExceptions.resx",
-              "RelativeDocumentMoniker": "GestaoTI.Communication\\Exceptions\\ResExceptions.resx",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Communication\\Exceptions\\ResExceptions.resx",
-              "RelativeToolTip": "GestaoTI.Communication\\Exceptions\\ResExceptions.resx",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
-              "WhenOpened": "2026-04-06T19:02:02.186Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "RepositoryDesktop.cs",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryDesktop.cs",
-              "RelativeDocumentMoniker": "GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryDesktop.cs",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryDesktop.cs",
-              "RelativeToolTip": "GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryDesktop.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAIwDwAAABIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T18:50:14.072Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IRepository.cs",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Interfaces\\IRepository.cs",
-              "RelativeDocumentMoniker": "GestaoTI.Domain\\Interfaces\\IRepository.cs",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Interfaces\\IRepository.cs",
-              "RelativeToolTip": "GestaoTI.Domain\\Interfaces\\IRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T18:40:37.571Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "GestaoDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Infrastructure\\Data\\Entity\\GestaoDbContext.cs",
-              "RelativeDocumentMoniker": "GestaoTI.Infrastructure\\Data\\Entity\\GestaoDbContext.cs",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Infrastructure\\Data\\Entity\\GestaoDbContext.cs",
-              "RelativeToolTip": "GestaoTI.Infrastructure\\Data\\Entity\\GestaoDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T18:35:42.909Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "GestaoTI.Infrastructure",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj",
-              "RelativeDocumentMoniker": "GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj",
-              "RelativeToolTip": "GestaoTI.Infrastructure\\GestaoTI.Infrastructure.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-06T18:33:22.473Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Generator.cs",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Services\\Generator.cs",
-              "RelativeDocumentMoniker": "GestaoTI.Domain\\Services\\Generator.cs",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Services\\Generator.cs",
-              "RelativeToolTip": "GestaoTI.Domain\\Services\\Generator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T18:07:13.111Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "GestaoTI.Application",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Application\\GestaoTI.Application.csproj",
-              "RelativeDocumentMoniker": "GestaoTI.Application\\GestaoTI.Application.csproj",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Application\\GestaoTI.Application.csproj",
-              "RelativeToolTip": "GestaoTI.Application\\GestaoTI.Application.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-06T18:01:20.177Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
@@ -210,62 +62,53 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Peripheral.cs",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Entities\\Peripheral.cs",
-              "RelativeDocumentMoniker": "GestaoTI.Domain\\Entities\\Peripheral.cs",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Entities\\Peripheral.cs",
-              "RelativeToolTip": "GestaoTI.Domain\\Entities\\Peripheral.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "RepositoryEquipament.cs",
+              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryEquipament.cs",
+              "RelativeDocumentMoniker": "GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryEquipament.cs",
+              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryEquipament.cs",
+              "RelativeToolTip": "GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryEquipament.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T02:51:49.009Z",
+              "WhenOpened": "2026-04-07T16:14:59.366Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "ESector.cs",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Entities\\Enums\\ESector.cs",
-              "RelativeDocumentMoniker": "GestaoTI.Domain\\Entities\\Enums\\ESector.cs",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Entities\\Enums\\ESector.cs",
-              "RelativeToolTip": "GestaoTI.Domain\\Entities\\Enums\\ESector.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T01:14:17.621Z",
+              "DocumentIndex": 3,
+              "Title": "ResExceptions.resx",
+              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Communication\\Exceptions\\ResExceptions.resx",
+              "RelativeDocumentMoniker": "GestaoTI.Communication\\Exceptions\\ResExceptions.resx",
+              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Communication\\Exceptions\\ResExceptions.resx",
+              "RelativeToolTip": "GestaoTI.Communication\\Exceptions\\ResExceptions.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-07T15:49:31.976Z",
               "EditorCaption": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "Orientation": 0,
-      "VerticalTabListWidth": 256,
-      "FloatingWindowState": {
-        "Id": "86fa1061-e8f1-438f-9375-95c26b915ac6",
-        "Display": 1,
-        "X": 438,
-        "Y": 169,
-        "Width": 1123,
-        "Height": 566,
-        "WindowState": 0
-      },
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 0,
-          "Children": [
+            },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Equipament.cs",
-              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Entities\\Equipament.cs",
-              "RelativeDocumentMoniker": "GestaoTI.Domain\\Entities\\Equipament.cs",
-              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Entities\\Equipament.cs",
-              "RelativeToolTip": "GestaoTI.Domain\\Entities\\Equipament.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAxAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "GestaoTI.Domain\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Domain\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "GestaoTI.Domain\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-06T01:29:59.075Z",
+              "WhenOpened": "2026-04-07T15:40:47.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RepositoryDesktop.cs",
+              "DocumentMoniker": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryDesktop.cs",
+              "RelativeDocumentMoniker": "GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryDesktop.cs",
+              "ToolTip": "C:\\Users\\Estagiario\\source\\repos\\MapaTI\\GestaoTI\\GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryDesktop.cs",
+              "RelativeToolTip": "GestaoTI.Infrastructure\\Data\\Entity\\Repository\\RepositoryDesktop.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAcwEUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T18:50:14.072Z",
               "EditorCaption": ""
             }
           ]

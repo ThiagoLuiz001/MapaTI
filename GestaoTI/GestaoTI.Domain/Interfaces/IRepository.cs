@@ -9,5 +9,7 @@
         public Task<T?> GetByCodeAsync(string code);
         public Task DeletebyIdAsync(int id);
         public Task DeleteAsync(T entity);
+        public Task<bool> ExistbyIdAsync(int id);
+        public Task<bool> ExistByEntityAsync(T entity);
     }
 }

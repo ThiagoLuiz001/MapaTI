@@ -3,7 +3,7 @@ using GestaoTI.Domain.Entities;
 using GestaoTI.Domain.Interfaces;
 using GestaoTI.Exceptions;
 using Microsoft.EntityFrameworkCore;
-using System.Reflection.Metadata;
+
 
 
 namespace GestaoTI.Infrastructure.Data.Entity.Repository
@@ -20,9 +20,20 @@ namespace GestaoTI.Infrastructure.Data.Entity.Repository
             await _db.SaveChangesAsync();
         }
 
-        public Task DeleteAsync(Desktop entity)
+        public async Task DeleteAsync(Desktop entity)
         {
-            throw new NotImplementedException();
+            try
+            {
+                if (!await ExistByEntityAsync(entity))
+                    throw new NotFoundException(string.Format(ResExceptions.NOT_FOUND_ENTITY, "Desktops", entity.InternalCode));
+                _db.Remove(entity);
+                await _db.SaveChangesAsync();
+            }
+            catch(DbUpdateException ex)
+            {
+                throw new DbConCurrencyException(string.Format(ResExceptions.DB_ERROR, "Deletar", entity.Id, ex.Message));
+            }
+                
         }
 
         public async Task DeletebyIdAsync(int id)
@@ -34,21 +45,26 @@ namespace GestaoTI.Infrastructure.Data.Entity.Repository
                     throw new NotFoundException(string.Format(ResExceptions.NOT_FOUND_ID, "Desktop",id));
                 _db.Desktops.Remove(obj);
                 await _db.SaveChangesAsync();
-            }catch(DbUpdateException ex)
+            }
+            catch(DbUpdateException ex)
             {
-                throw new DbConCurrencyException(string.Format(ResExceptions.DB_ERROR,"Deletar", nameof(_db.Desktops), ex));
+                throw new DbConCurrencyException(string.Format(ResExceptions.DB_ERROR,"Deletar", nameof(_db.Desktops), ex.Message));
             }
         }
 
-        /// <summary>
-        /// Não há implementação para esse metodo nessa função
-        /// </summary>
-        /// <param name="code"></param>
-        /// <returns></returns>
-        /// <exception cref="NotImplementedException"></exception>
-        public Task<Desktop?> GetByCodeAsync(string code)
+        public async Task<bool> ExistByEntityAsync(Desktop entity)
         {
-            throw new NotImplementedException();
+            return await _db.Desktops.AnyAsync(x=> x.Id == entity.Id && x.InternalCode == entity.InternalCode);
+        }
+
+        public async Task<bool> ExistbyIdAsync(int id)
+        {
+            return await _db.Desktops.AnyAsync(x => x.Id == id);
+        }
+
+        public async Task<Desktop?> GetByCodeAsync(string code)
+        {
+            return await _db.Desktops.Include(x => x.User).FirstOrDefaultAsync(y => y.InternalCode == code);
         }
 
         public async Task<Desktop?> GetByIdAsync(int id)
@@ -58,12 +74,24 @@ namespace GestaoTI.Infrastructure.Data.Entity.Repository
 
         public async Task<List<Desktop>?> GetRangeAsync()
         {
-            return await _db.Desktops.Include(x=>x.User).ToListAsync(); 
+            return await _db.Desktops.Include(x=>x.User).Where(x => x.Active).ToListAsync(); 
         }
 
-        public Task UpdateAsync(Desktop entity)
+        public async Task UpdateAsync(Desktop entity)
         {
-            throw new NotImplementedException();
+            var any = await ExistByEntityAsync(entity);
+            if (!any)
+                throw new NotFoundException(string.Format(ResExceptions.NOT_FOUND_ENTITY, nameof(_db.Desktops), entity.InternalCode));
+            try
+            {
+                _db.Desktops.Update(entity);
+                await _db.SaveChangesAsync();
+            }
+            catch(DbUpdateConcurrencyException ex)
+            {
+                throw new DbConCurrencyException(string.Format(ResExceptions.DB_ERROR, "Atualizar", nameof(_db.Desktops),ex.Message));
+            }
+            
         }
     }
 }

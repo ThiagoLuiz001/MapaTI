@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestaoTI.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e37416d0784988640a4f51c5452ce68a467af282")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+897db17bc7929b4676ad1083f20e8ccc4dabac2b")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestaoTI.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestaoTI.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

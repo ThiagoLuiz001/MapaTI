@@ -14,29 +14,21 @@ namespace GestaoTI.Domain.Entities
         public Etype Type { get; set; }
 
 
-        public string getDescription()
-        {
-            return MachineName;
-        }
+        public void SetInternalCode() => InternalCode = Generator.GenarateInternalCode(Id, Type);
 
-        public int getId()
-        {
-            return Id;
-        }
+        public string getDescription()=> HostName;
+        
 
-        public string getInternalCode()
-        {
-            return Generator.GenarateInternalCode(Id,Type);
-        }
+        public int getId()=> Id;
+        
 
-        public ESector getSector()
-        {
-            return Located;
-        }
+        public string getInternalCode() => InternalCode;
+        
 
-        public Etype getType()
-        {
-            return Type;
-        }
+        public ESector getSector()=> Located;
+        
+
+        public Etype getType() =>Type;
+        
     }
 }

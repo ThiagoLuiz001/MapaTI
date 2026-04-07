@@ -71,6 +71,15 @@ namespace GestaoTI.Communication.Exceptions {
         }
         
         /// <summary>
+        ///   Consulta uma cadeia de caracteres localizada semelhante a Não foi possível encontrar os dados na base {0} a partir da entidade com Codigo Interno {1}..
+        /// </summary>
+        public static string NOT_FOUND_ENTITY {
+            get {
+                return ResourceManager.GetString("NOT_FOUND_ENTITY", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Consulta uma cadeia de caracteres localizada semelhante a Não foi encontrado o {0} com id {1}..
         /// </summary>
         public static string NOT_FOUND_ID {
